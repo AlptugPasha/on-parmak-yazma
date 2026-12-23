@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>On parmak yazma</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="claude:search" content="Türkçe Q klavyede on parmak yazmayı seviye seviye öğreten uygulama. Kişi kâğıttaki metni yazar; ekrandaki klavye sıradaki tuşu ve onu basması gereken parmağı kırmızıyla gösterir. 26 seviye F ve J'den başlar, dakikada 90 kelimeye kadar çıkar; zor modda beş tur üst üste hatasız yazmak gerekir. Günün yarışı, yıldız ve rütbe vardır. Mavi-yeşil eski bir daktilo gibi görünür; Mekanik, Şeker ve Retro klavye temaları ile red, brown, blue ve green switch sesleri de vardır. Diğer adları: klavye hızlandırma, typing tutor, touch typing trainer.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Jost:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#84b5b3,#0b2426);--ink:light-dark(#0b1f21,#e4efec);
+--case:light-dark(#28585b,#1d4a4d);--caseink:#eaf4f2;
+--paper:light-dark(#ffffff,#dfe7e3);--type:#10201f;--wait:#5b6a69;
+--line:light-dark(#b9cfcd,#2c5a5d);--soft:light-dark(#40595a,#a9c4c1);
+--red:#d3281a;--c0:#f0c040;--c1:#8fd0e6;--c2:#f4f6f3;--c3:#f4b2c1;--mod:#a9c0be;--bink:light-dark(#0b1f21,#e4efec)}
+/* klavye temaları */
+body[data-t=mekanik]{--bg:light-dark(#434959,#16181e);--ink:#f3f5fa;--case:#14161b;--caseink:#f3f5fa;--paper:#1d2029;--type:#f3f5fa;--wait:#9aa2b5;--red:#7b3ff2;--bad:#ff8080;
+--c0:#ffcf4a;--c1:#62d0ff;--c2:#f3f5fa;--c3:#ff93b7;--k0:#2c303b;--k1:#2c303b;--k2:#2c303b;--k3:#2c303b;--mod:#20232b;--t0:var(--c0);--t1:var(--c1);--t2:var(--c2);--t3:var(--c3);--mt:#aeb5c5;--under:#07080a;--hand:#fff;--ho:.17;--rx:6px;--roll:#07080a;--knob:none;
+--band:light-dark(#fff,#1f222b);--line:light-dark(#cdd2dd,#3b404e);--soft:light-dark(#535a6b,#a9b0c0);--bink:light-dark(#15171c,#f3f5fa)}
+body[data-t=seker]{--bg:light-dark(#f6abc8,#37162a);--ink:light-dark(#3d1029,#ffe6ef);--case:light-dark(#fff1f7,#6d2e4e);--caseink:light-dark(#3d1029,#ffe6ef);--paper:light-dark(#fff,#fbe9f1);--type:#3d1029;--wait:#7f5c72;--red:#c2185b;
+--c0:#ffd977;--c1:#a8dcff;--c2:#d3c1ff;--c3:#ffa9c6;--mod:#f0d6e2;--under:light-dark(#cf8fae,#2c0f1e);--hand:#5b1a3c;--ho:.28;--rx:21px;--roll:#7d2c52;--knob:none;
+--band:light-dark(#fff,#4a2038);--line:light-dark(#efc4d5,#7c405e);--soft:light-dark(#7a4a62,#e5b8cb);--bink:light-dark(#3d1029,#ffe6ef)}
+body[data-t=retro]{--bg:light-dark(#bfa67f,#271e14);--ink:light-dark(#241a0d,#f3e8d4);--case:light-dark(#e6dcc6,#5b4c39);--caseink:light-dark(#241a0d,#f3e8d4);--paper:#372d9c;--type:#fff;--wait:#b9b4fa;--red:#c8371b;--bad:#ffb8a3;--nb:#ffe27a;--nc:#241a0d;
+--c0:#e6ac45;--c1:#86bade;--c2:#f6f0e2;--c3:#a9c77e;--mod:#6a5442;--mt:#f6ecd9;--under:light-dark(#8d7a5c,#1c150c);--hand:#2b1f12;--ho:.36;--rx:3px;--roll:#2b2118;--knob:none;
+--band:light-dark(#fff,#3a2f23);--line:light-dark(#dccdb0,#675540);--soft:light-dark(#69563d,#d0bd9b);--bink:light-dark(#241a0d,#f3e8d4)}
+body.hard{--bg:light-dark(#b3261b,#3d0d09);--ink:#fff3f0;--case:#241d1d;--caseink:#fbeeee;--under:#0a0707;--focus:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Jost,"Century Gothic","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1{font-size:19px;font-weight:600}
+h2{font-size:clamp(28px,4vw,38px);line-height:1.05;font-weight:500}
+h3{font-size:20px;font-weight:600;line-height:1.2}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border-radius:9px;border:0;padding:6px 16px;background:none}
+:focus-visible{outline:3px solid var(--focus,var(--red));outline-offset:2px}
+#paper:focus{outline:0}
+.wrap{max-width:1000px;margin:auto;padding-inline:max(16px,3vw)}
+header{display:flex;align-items:center;gap:4px 8px;flex-wrap:wrap;padding-block:8px}
+header h1{margin-right:14px}
+header button{padding-inline:8px;font-size:16px;white-space:nowrap}
+header button[aria-pressed]::before{content:"";display:inline-block;width:12px;height:12px;border:2px solid currentColor;border-radius:4px;margin-right:8px;vertical-align:-1px}
+header button[aria-pressed=true]::before{background:currentColor;box-shadow:inset 0 0 0 2px var(--bg)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 32px;padding-block:4px 18px}
+.top>div:first-child{flex:1 1 320px}
+.top p{max-width:56ch;margin-top:6px}
+.read{display:flex;flex-wrap:wrap;gap:12px 28px}
+.read div:last-child{min-width:148px}
+#me{font-size:16px;margin-right:auto}
+.read div{font-size:15px;line-height:1.25}
+.read b{display:block;font-size:34px;line-height:1;font-weight:500;font-variant-numeric:tabular-nums}
+
+/* daktilo */
+.machine{max-width:min(940px,132vh);margin:auto}
+#paper{background:var(--paper);color:var(--type);width:calc(100% - 84px);margin:auto;padding:20px 28px 14px;border-radius:3px 3px 0 0;min-height:160px;cursor:text}
+#win{height:calc(3 * 1.6 * 26px);overflow:hidden}
+#text{position:relative;font:26px/1.6 "Courier Prime",Consolas,"Courier New",monospace;white-space:break-spaces;color:var(--wait);transition:transform .18s}
+#text span.ok{color:var(--type)}
+#text span.bad{color:var(--bad,var(--red));text-decoration:underline;text-underline-offset:5px}
+#text span.now{background:var(--nb,var(--red));color:var(--nc,#fff);border-radius:3px}
+#done{display:grid;gap:10px}
+#done h3{font-size:26px;font-weight:500}
+#done .go{display:flex;flex-wrap:wrap;gap:8px}
+.main{background:var(--red);color:#fff;font-weight:600}
+.alt{box-shadow:inset 0 0 0 2px currentColor}
+[hidden]{display:none!important}
+.roller{position:relative;height:26px;background:var(--roll,linear-gradient(#4a5554,#141a1a 45%,#050707));border-radius:5px;margin-inline:14px}
+.roller::before,.roller::after{content:"";display:var(--knob,block);position:absolute;top:-5px;width:20px;height:36px;border-radius:5px;background:repeating-linear-gradient(#0a0d0d 0 3px,#39423f 3px 5px)}
+.roller::before{left:-14px}.roller::after{right:-14px}
+.roller i{position:absolute;inset:auto 34px 8px 34px;height:10px;border-radius:5px;background:#ffffff26;overflow:hidden}
+.roller i::after{content:"";position:absolute;inset:0;background:var(--red);transform-origin:left;transform:scaleX(var(--p,0))}
+.case{background:var(--case);color:var(--caseink);border-radius:26px 26px 34px 34px;padding:12px 22px 0;overflow:hidden}
+#cue{text-align:center;min-height:30px;font-size:18px;margin-bottom:8px}
+#cue b{display:inline-block;min-width:30px;padding:0 9px;border-radius:6px;background:var(--red);color:#fff;font-weight:600}
+svg{display:block;width:100%;height:auto}
+svg text{font:500 24px Jost,"Segoe UI",sans-serif;text-anchor:middle;fill:#10201f}
+.l0{fill:var(--t0,#10201f)}.l1{fill:var(--t1,#10201f)}.l2{fill:var(--t2,#10201f)}.l3{fill:var(--t3,#10201f)}.bump{fill:var(--t2,#10201f)}
+svg .sm{font-size:17px;fill:var(--mt,#10201f)}
+.f0{fill:var(--k0,var(--c0))}.f1{fill:var(--k1,var(--c1))}.f2{fill:var(--k2,var(--c2))}.f3{fill:var(--k3,var(--c3))}.fm{fill:var(--mod)}
+.under{fill:var(--under,#0d2d2f)}
+.cap,.under{rx:var(--rx,9px)}
+.cap{transition:transform .06s}
+.cap.hit{transform:translateY(4px)}
+.cap.now{fill:var(--red)}
+svg text.now{fill:#fff}
+.blind text:not(.sm){visibility:hidden}
+#hands{opacity:var(--ho,.34)}#hands *{stroke:var(--hand,#0b1f21)}
+#hands .palm{fill:var(--hand,#0b1f21);stroke:none}
+.fg{fill:none;stroke-width:36;stroke-linecap:round;transition:d .1s}
+#act .fg{stroke:var(--red);opacity:.62}
+.nohand #hands,.nohand #act{display:none}
+.skip{display:block;margin:10px auto 0}
+
+.pips{display:flex;align-items:center;gap:7px;margin-top:10px;font-size:16px}
+.pips i{width:30px;height:28px;border-radius:7px;box-shadow:inset 0 0 0 2px currentColor}
+.pips i.on{background:var(--c0);box-shadow:0 3px 0 #0005}
+#ghost{position:absolute;top:2px;width:4px;height:22px;margin-left:-2px;border-radius:2px;background:#fff;left:calc(34px + (100% - 68px)*var(--g,0))}
+
+.pick{position:relative}
+.pop{position:absolute;z-index:5;right:0;top:48px;width:268px;padding:8px;border-radius:12px;background:var(--band,light-dark(#fff,#123538));color:var(--bink);box-shadow:0 8px 26px #0006;display:grid}
+.pop button{display:flex;align-items:center;text-align:left;gap:4px}
+.pop button span{margin-left:auto;display:flex;gap:3px;padding:7px 8px;border-radius:7px}
+.pop button span i{width:13px;height:15px;border-radius:3px}
+#sounds{width:330px;max-width:calc(100vw - 32px)}
+#sounds p{padding:6px 8px 8px;font-size:16px;line-height:1.35}
+#sounds small{font-size:14px;color:var(--soft);margin-left:auto;padding-left:10px}
+#sounds .stem{flex:none;width:24px;height:24px;border-radius:5px;margin-inline:2px 8px;box-shadow:inset 0 0 0 1px #0003;background:linear-gradient(#fffd 0 0) center/12px 4px no-repeat,linear-gradient(#fffd 0 0) center/4px 12px no-repeat,var(--s)}
+#sounds label{display:flex;align-items:center;gap:12px;min-height:44px;padding:4px 8px;font-size:16px}
+#sounds input{flex:1;height:28px;accent-color:var(--red)}
+
+/* yarış */
+.race{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 48px;margin-bottom:52px}
+.race p{font-size:16px;color:var(--soft);margin-top:6px}
+.race .big{font-size:52px;line-height:1.1;color:var(--bink);font-weight:500;margin-top:14px}
+.race .go{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.meter{height:20px;border-radius:5px;margin-top:10px;box-shadow:inset 0 0 0 1.5px var(--line);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--c0)}
+.race h3+*{margin-top:8px}.race .day{margin-top:24px}
+.earn{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 0;margin:8px 0 0;font-size:16px;max-width:620px}
+.earn dt,.earn dd{margin:0;padding-block:4px;border-top:1px solid var(--line)}.earn dd{font-weight:600}
+
+/* seviyeler */
+.band{--focus:var(--red);color:var(--bink);background:var(--band,light-dark(#fff,#123538));margin-top:34px;padding-block:clamp(32px,5vw,56px)}
+.band h2{margin-bottom:10px}
+.stage{display:grid;grid-template-columns:220px minmax(0,1fr);gap:8px 24px;padding-block:18px;border-top:1px solid var(--line)}
+.stage p{font-size:16px;color:var(--soft);line-height:1.35;margin-top:3px}
+.keys{display:flex;flex-wrap:wrap;gap:10px}
+.lv{min-width:74px;min-height:64px;padding:6px 12px;font-weight:600;font-size:18px;line-height:1.15;color:#10201f;background:var(--c1);box-shadow:0 4px 0 #0b1f2155}
+.lv small{display:block;font-size:14px;font-weight:500;letter-spacing:1px}
+.lv:disabled{background:none;color:var(--soft);box-shadow:inset 0 0 0 1.5px var(--line);cursor:not-allowed}
+.lv.done{background:var(--c0)}
+.lv.cur{background:var(--red);color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:36px;margin-top:40px}
+.fr{display:grid;grid-template-columns:96px minmax(0,1fr) 122px;gap:12px;align-items:center;font-size:16px;padding-block:5px}
+.fr i{display:block;height:20px;border-radius:4px;box-shadow:inset 0 0 0 1px #0b1f2133}
+.fr span:last-child{font-variant-numeric:tabular-nums;font-size:15px}
+#hist{display:flex;align-items:end;gap:4px;height:150px;margin-block:12px 6px;border-bottom:2px solid var(--line)}
+#hist i{flex:1;max-width:26px;background:var(--soft);border-radius:3px 3px 0 0}
+#hist i:last-child{background:var(--red)}
+.two p{color:var(--soft);font-size:16px}
+.two button{margin-top:14px}
+.foot{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;font-size:16px;color:var(--soft)}
+.foot p{flex:1 1 300px}
+@media(max-width:700px){header{position:relative}.pick{position:static}.pop{top:100%}.stage,.two,.race{grid-template-columns:minmax(0,1fr)}
+#paper{width:calc(100% - 44px);padding-inline:16px}.case{padding-inline:10px;border-radius:18px}
+#text{font-size:22px}#win{height:calc(3 * 1.6 * 22px)}svg text{font-size:31px}svg .sm{font-size:21px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>On parmak yazma</h1>
+<span id="me"></span>
+<button id="o-hard" aria-pressed="false">Zor mod</button>
+<div class="pick"><button id="o-theme" aria-expanded="false" aria-controls="themes"></button><div class="pop" id="themes" hidden></div></div>
+<button id="o-blind" aria-pressed="false">Harfleri gizle</button>
+<button id="o-hand" aria-pressed="true">Eller</button>
+<div class="pick"><button id="o-snd" aria-expanded="false" aria-controls="sounds"></button><div class="pop" id="sounds" hidden><p>Laptop kullanıyorsan klavye sesini aç, her tuşta seçtiğin switch duyulsun.</p><div id="sw-list"></div><label for="vol">Ses düzeyi<input type="range" id="vol" min="5" max="100" step="5"></label></div></div>
+<claude-share></claude-share>
+</header>
+<div class="top">
+<div><h2 id="title">F ve J</h2><p id="tip"></p><div class="pips" id="streak" hidden></div></div>
+<div class="read">
+<div><b id="r-w">0</b>kelime/dk<br><span id="g-w"></span></div>
+<div><b id="r-a">%100</b>doğruluk<br><span id="g-a"></span></div>
+<div><b id="r-l">0</b><span id="r-lt"></span><br><span id="g-l"></span></div>
+</div>
+</div>
+<main class="machine">
+<div id="paper" tabindex="-1">
+<div id="win"><div id="text"></div></div>
+<div id="done" hidden aria-live="polite"><h3 id="d-h"></h3><p id="d-p"></p><div class="go"><button class="main" id="d-next"></button><button class="alt" id="d-again"></button><button class="alt" id="d-dare" hidden>Arkadaşına meydan oku</button></div></div>
+</div>
+<div class="roller"><i id="bar"></i><s id="ghost"></s></div>
+<div class="case"><p id="cue"></p><svg id="kb" viewBox="0 0 900 372" role="img" aria-label="Türkçe Q klavye ve parmakların yeri"></svg></div>
+</main>
+<button class="skip" id="skip">Bunu biliyorum, sonraki seviyeyi aç</button>
+</div>
+
+<section class="band"><div class="wrap">
+<div class="race">
+<div><h2>Günün yarışı</h2><p>Bugün herkese aynı metin çıkar. Bir arkadaşını çağır, kim daha hızlı görün.</p><p class="big" id="dr-w"></p><p id="dr-p"></p>
+<div class="go"><button class="main" id="race">Yarışa başla</button><button class="alt" id="dare" hidden>Arkadaşına meydan oku</button></div><p id="dare-p" aria-live="polite"></p></div>
+<div><h3 id="k-h"></h3><div class="meter"><i id="k-b"></i></div><p id="k-p"></p>
+<h3 class="day" id="y-h"></h3><div class="pips" id="y-b"></div><p id="y-p"></p></div>
+<dl class="earn" style="grid-column:1/-1"><dt>Normal seviyeyi geç</dt><dd>3 yıldıza kadar</dd><dt>Zor modda hatasız bir tur yaz</dt><dd>1 yıldız</dd><dt>Zor seviyeyi 5 hatasız turla bitir</dt><dd>5 yıldız</dd><dt>Kendi rekorunu kır</dt><dd>1 yıldız</dd><dt>Bir günde 5 tur bitir</dt><dd>2 yıldız</dd></dl>
+</div>
+<h2 id="lv-h">Seviyeler</h2><p id="lv-p"></p>
+<div id="stages"></div>
+<div class="two">
+<div><h3 id="f-h">Parmakların</h3><div id="fing"></div><button class="main" id="weak" hidden>Zayıf tuşlarımı çalış</button></div>
+<div><h3 id="h-h">Hızın</h3><div id="hist"></div><p id="h-p"></p></div>
+</div>
+<div class="foot"><p>Uygulama hangi parmağı kullandığını göremez, sadece doğrusunu gösterir. Kırmızı parmağa uymak sende. Bileğin ağrırsa ara ver.</p>
+<button id="reset">İlerlemeyi sıfırla</button><button class="main" id="reset2" hidden>Evet, hepsini sil</button></div>
+</div></section>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const pick = a => a[Math.random() * a.length | 0];
+const mix = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+const up = c => c.toLocaleUpperCase('tr'), low = c => c.toLocaleLowerCase('tr');
+
+/* ---------- klavye: Türkçe Q ---------- */
+// chars, shifted chars, finger per key (0-3 left little..index, 4-7 right index..little), x of first key, key codes
+const ROWS = [
+  ['"1234567890*-', "é!'^+%&/()=?_", '0012334456777', 0, 'Backquote Digit1 Digit2 Digit3 Digit4 Digit5 Digit6 Digit7 Digit8 Digit9 Digit0 Minus Equal'],
+  ['qwertyuıopğü', '', '012334456777', 90, 'KeyQ KeyW KeyE KeyR KeyT KeyY KeyU KeyI KeyO KeyP BracketLeft BracketRight'],
+  ['asdfghjklşi,', '           ;', '012334456777', 105, 'KeyA KeyS KeyD KeyF KeyG KeyH KeyJ KeyK KeyL Semicolon Quote Backslash'],
+  ['<zxcvbnmöç.', '>         :', '00123344567', 75, 'IntlBackslash KeyZ KeyX KeyC KeyV KeyB KeyN KeyM Comma Period Slash']];
+const MODS = [[780, 0, 120, 'Sil'], [0, 1, 90, 'Tab'], [810, 1, 90, 'Enter'], [0, 2, 105, 'Caps'], [825, 2, 75, ''], [0, 3, 75, 'Shift', 'sl'], [735, 3, 165, 'Shift', 'sr'],
+  [0, 4, 75, 'Ctrl'], [75, 4, 75, 'Win'], [150, 4, 75, 'Alt'], [225, 4, 375, 'Boşluk', 'sp'], [600, 4, 75, 'AltGr'], [675, 4, 75, 'Win'], [750, 4, 75, ''], [825, 4, 75, 'Ctrl']];
+const NAMES = ['sol serçe', 'sol yüzük', 'sol orta', 'sol işaret', 'sağ işaret', 'sağ orta', 'sağ yüzük', 'sağ serçe', 'başparmak', 'başparmak'];
+const tone = f => f < 4 ? f : 7 - f;
+const KEY = {};
+let caps = '', labels = '';
+const cap = (id, x, y, w, cls, label, sm) => {
+  caps += `<rect class="under" x="${x + 3}" y="${y + 6}" width="${w - 6}" height="53" rx="9"/><rect class="cap ${cls}" id="c-${id}" x="${x + 3}" y="${y + 2}" width="${w - 6}" height="52" rx="9"/>`;
+  labels += `<text id="t-${id}" class="${sm ? 'sm' : cls.replace('f', 'l')}" x="${x + w / 2}" y="${y + (sm ? 34 : 37)}">${label.replace('<', '&lt;')}</text>`;
+};
+ROWS.forEach(([ch, sh, fi, x0, codes], r) => [...ch].forEach((c, i) => {
+  const id = r + '-' + i, x = x0 + i * 60, k = {id, f: +fi[i], x: x + 30, y: r * 60 + 28, code: codes.split(' ')[i], base: c};
+  KEY[c] = k;
+  const s = r === 1 || (r === 2 && i < 11) || (r === 3 && i > 0 && i < 10) ? up(c) : (sh[i] || ' ').trim();
+  if (s) KEY[s] = {...k, shift: k.f < 4 ? 'sr' : 'sl'};
+  cap(id, x, r * 60, 60, 'f' + tone(k.f), up(c));
+}));
+MODS.forEach(([x, r, w, l, id], i) => cap(id || 'm' + i, x, r * 60, w, 'fm', l, 1));
+KEY[' '] = {id: 'sp', f: 9, code: 'Space', base: ' '};
+const bumps = ['f', 'j'].map(c => `<rect x="${KEY[c].x - 9}" y="${KEY[c].y + 18}" width="18" height="3.5" rx="1.7" class="bump"/>`).join('');
+
+const KN = [[165, 320], [208, 304], [255, 300], [304, 308], [506, 308], [555, 300], [602, 304], [645, 320], [322, 378], [488, 378]];
+const HOME = [...'asdfjklş'].map(c => [KEY[c].x, KEY[c].y + 6]).concat([[352, 284], [458, 284]]);
+const reach = (f, x, y) => { const [a, b] = KN[f]; return `M${a} ${b}Q${a} ${(b + y) / 2} ${x} ${y}`; };
+const palm = '<path class="palm" d="M147 400V326q0-24 26-28l100-14q52-4 56 40l4 76z"/>';
+$('kb').innerHTML = caps + bumps + `<g id="hands">${palm}<g transform="translate(810) scale(-1 1)">${palm}</g>` +
+  HOME.map((h, f) => `<path class="fg" id="h${f}" d="${reach(f, ...h)}"/>`).join('') +
+  '</g><g id="act"><path class="fg" id="a1"/><path class="fg" id="a2"/></g>' + labels;
+
+/* ---------- içerik ---------- */
+const WORDS = `ada dal kal sal şal fal hal daha kasa kafa halk halka dalga şaka saha sakal ilk iki iş diş kişi asil sahil dahil dikiş gidiş aşk kaş gaga
+kar kara uslu kuş kurs durak kural kulak arka karar fikir giriş şifa sağ dur gurur ısrar sıra ışık kısa kırk sarı şarkı kardeş ses deri geri şeker eski dere gider asker gerek herkes kadar seri
+okul oda soru koşu oldu orada dolu kol koku korku orkide ofis rol okur kapı kap para park hep grup ipek parlak proje kapalı
+kitap saat tarih yıl ay yol kolay yaş yatak yarış hayat tuş tahta şehir tatil toprak yeşil yaprak işaret hayal
+dağ doğru ülke yürek gül yüksek sağlık düş düşük türkü eğri soğuk değer yağış üst güç
+ev masa mavi hava kahve sevgi müdür yemek resim ilham mektup müşteri vakit araştırma kelime mutlu yardım
+ben insan bir bugün yarın gün anne baba bilgi bahar büyük neden yeni benim kadın sabah merhaba bina beyaz
+gece köy göl önce cevap dört köprü göre gönül pencere acele yabancı böyle bölüm öğrenci cadde
+çocuk çok ağaç kaç çiçek geçen çalışma için çay açık üç küçük seçim başlangıç
+zaman güzel deniz hızlı yazı kız yüz söz gözlük temiz uzun yaz düz zor`.split(/\s+/);
+const CAPS = 'Ankara İzmir Bursa Ali Zeynep Ege Kars Van Rize Sinop Işık Umut Çanakkale Ömer Fatma Hatay Deniz Tokat Leyla Yalova Gül Mersin Şırnak Pınar'.split(' ');
+const PUNCT = ["Nasılsın, iyi misin?", "Harika, başardın!", "Ali'nin kitabı burada.", "Saat kaç oldu?", "Dur, bekle!", "Ankara'ya ne zaman gidiyoruz?", "Evet, hayır, belki.", "İzmir'de hava nasıl?", "Çay mı, kahve mi?", "Acele etme, vakit var!", "Zeynep'e selam söyle.", "Ne güzel bir gün!"];
+const NUMS = ['24 saat', '365 gün', '60 dakika', '7 gün', '81 il', '12 ay', '1923 yılı', '100 kelime', '48 sayfa', '30 öğrenci', '96 soru', '1050 metre'];
+const SENT = `Damlaya damlaya göl olur.|Bugün hava çok güzel, biraz yürüyelim.|Sabah erken kalkan yol alır.|Kitap okumak insanı başka dünyalara götürür.|Yarın sabah saat dokuzda buluşalım.|Çay demlendi, bardakları getirir misin?|Her gün biraz çalışmak, bir günde çok çalışmaktan iyidir.|Sakla samanı, gelir zamanı.|Yağmur dinince sokaklar pırıl pırıl oldu.|Klavyeye bakmadan yazmak sabır ister.|Kedi pencerenin önünde uyuyakaldı.|Bu akşam ne pişirelim, bir fikrin var mı?|Vapur iskeleye yanaşırken martılar havalandı.|Öğretmen soruyu bir kez daha anlattı.|Güneş batarken deniz turuncuya döndü.|Bir elin nesi var, iki elin sesi var.|Toplantı uzayınca öğle yemeğini kaçırdık.|Eski fotoğraflara bakıp uzun uzun güldük.|Parmakların yerini bilirse gözün metinde kalır.|Önce doğru yaz, hız arkasından gelir.|Trenin kalkmasına beş dakika var, koş!|Bahçedeki erik ağacı bu yıl erken çiçek açtı.|Ağaç yaşken eğilir.|Dosyayı kaydetmeyi unutma, sonra üzülürsün.|Kardeşim gitar çalmayı kendi kendine öğrendi.|Dolmuş dolunca şoför yola çıktı.|Mutfaktan mis gibi ekmek kokusu geliyordu.|Yeni bir dil öğrenmek için her gün tekrar gerekir.|Işıklar sönünce salonda herkes sustu.|Pazardan domates, biber ve taze nane aldım.|Kar yağınca okullar iki gün tatil edildi.|Hangi yoldan gidersek daha çabuk varırız?|Dedem her sabah gazetesini balkonda okur.|Fırtına yüzünden uçağımız geç kalktı.|Jale ve Vefa projeyi zamanında bitirdi.|Zor görünen işler başlayınca kolaylaşır.`.split('|');
+
+const STAGES = [
+  ['Temel sıra', 'Parmakların evi. Her tuştan sonra buraya dön.', 0, 6],
+  ['Üst sıra', 'Parmak yukarı uzanır, sonra geri gelir.', 6, 12],
+  ['Alt sıra', 'Parmak aşağı kıvrılır, bilek oynamaz.', 12, 17],
+  ['Gerçek yazı', 'Büyük harf, noktalama ve rakamlar.', 17, 20],
+  ['Hız', 'Dakikada 25 kelimeden 90 kelimeye.', 20, 26]];
+// label, new keys (or generator), speed goal, accuracy goal, tip
+const LV = [
+  ['F ve J', 'fj', 8, 95, 'İki işaret parmağını F ve J üstüne koy. Tuşlardaki küçük çıkıntıları hisset, klavyeye bakma.'],
+  ['D ve K', 'dk', 8, 95, 'Orta parmaklar D ve K üstünde durur. İşaret parmakların yerinden kalkmasın.'],
+  ['S ve L', 'sl', 9, 95, 'Yüzük parmakları biraz tembeldir. Yavaş bas, ama hep onlarla bas.'],
+  ['A ve Ş', 'aş', 9, 95, 'Serçe parmaklar A ve Ş üstünde. Sekiz parmağın artık evinde.'],
+  ['G ve H', 'gh', 10, 95, 'İşaret parmakları içe doğru bir tuş kayar, sonra F ve J’ye döner.'],
+  ['İ', 'i', 10, 95, 'Sağ serçe parmak Ş’den bir tuş sağa uzanır.'],
+  ['R ve U', 'ru', 11, 95, 'İşaret parmakları yukarı uzanır. Diğer parmaklar yerinde kalır.'],
+  ['E ve I', 'eı', 12, 95, 'Orta parmaklar yukarı. Noktasız I üst sırada, noktalı İ temel sırada.'],
+  ['W ve O', 'wo', 12, 95, 'Yüzük parmakları yukarı. W için bileğini değil parmağını oynat.'],
+  ['Q ve P', 'qp', 12, 95, 'Serçe parmaklar yukarı. Elin kayarsa F ve J çıkıntısını bul.'],
+  ['T ve Y', 'ty', 13, 95, 'İşaret parmakları yukarı ve içe uzanır.'],
+  ['Ğ ve Ü', 'ğü', 13, 95, 'İkisi de sağ serçenin işi. Uzak tuşlar, acele etme.'],
+  ['V ve M', 'vm', 14, 95, 'İşaret parmakları aşağı kıvrılır.'],
+  ['B ve N', 'bn', 14, 95, 'B sol işaret, N sağ işaret parmağının.'],
+  ['C ve Ö', 'cö', 15, 95, 'Orta parmaklar aşağı.'],
+  ['X ve Ç', 'xç', 15, 95, 'Yüzük parmakları aşağı.'],
+  ['Z , .', 'z,.', 15, 95, 'Z sol serçe, virgül ve nokta sağ serçe. Bütün harfler tamam.'],
+  ['Shift', 'CAPS', 16, 95, 'Harfi bir el basar, Shift’i öbür elin serçe parmağı tutar.'],
+  ['? ! ’', 'PUNCT', 18, 95, 'Bu işaretler de Shift ister. Önce Shift’i tut, sonra tuşa bas.'],
+  ['0 – 9', 'NUMS', 15, 95, 'Rakamlar en uzak sıra. Her rakamdan sonra temel sıraya dön.'],
+  ['25', 'SENT', 25, 95, 'Artık cümleler. Harf harf değil, kelime kelime düşün.'],
+  ['35', 'SENT', 35, 95, 'Aynı tempoda yaz. Hızlanıp takılmaktansa düzenli git.'],
+  ['45', 'SENT', 45, 95, 'Yukarıdan “Harfleri gizle”yi aç, gözün sadece kâğıtta kalsın.'],
+  ['55', 'SENT', 55, 95, 'Yazdığın kelimeye değil, bir sonrakine bak.'],
+  ['70', 'SENT', 70, 95, 'Tuşlara hafif bas. Sert vuruş seni yavaşlatır.'],
+  ['90', 'SENT', 90, 95, 'Son seviye. Omuzlarını gevşet ve akışına bırak.']];
+
+const fill = (list, len) => { let out = '', bag = []; while (out.length < len) { if (!bag.length) bag = mix(list); out += (out ? ' ' : '') + bag.pop(); } return out; };
+function drill(nw, pool) {
+  const N = [...nw], P = [...pool], out = [];
+  N.forEach(c => out.push(c.repeat(3)));
+  if (N.length > 1) out.push(N[0] + N[1] + N[0], N[1] + N[0] + N[1]);
+  const can = WORDS.filter(w => [...w].every(c => pool.includes(c)));
+  for (let i = 0; i < (can.length > 5 ? 9 : 19); i++) out.push(Array.from({length: 3 + (i > 4)}, () => Math.random() < .6 ? pick(N) : pick(P)).join(''));
+  const own = mix(can.filter(w => N.some(c => w.includes(c)))).slice(0, 9);
+  const words = own.concat(mix(can.filter(w => !own.includes(w))).slice(0, 10 - own.length));
+  mix(words).forEach(w => out.push(w + (nw.includes('.') ? pick([',', '.', '']) : '')));
+  return out.join(' ');
+}
+function makeText(i) {
+  if (i === -2) return daily();
+  if (i < 0) return drill(weakKeys().join(''), poolAt(16));
+  const g = LV[i][1];
+  if (g === 'CAPS') return fill(CAPS, 120);
+  if (g === 'PUNCT') return fill(PUNCT, 130);
+  if (g === 'NUMS') return mix([...mix([...'1234567890']).join('').match(/.{1,3}/g), ...mix([...'1234567890']).join('').match(/.{1,4}/g), ...mix(NUMS).slice(0, 9)]).join(' ');
+  if (g === 'SENT') return fill(SENT, i < 22 ? 170 : 240);
+  return drill(g, poolAt(i));
+}
+const today = (o = 0) => { const x = new Date(); x.setDate(x.getDate() + o); return [x.getFullYear(), x.getMonth() + 1, x.getDate()].map(v => String(v).padStart(2, '0')).join('-'); };
+function daily() { // same date, same text, on every computer
+  let h = 7; for (const c of today()) h = (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0;
+  const rnd = () => { h = (h + 0x6D2B79F5) >>> 0; let t = Math.imul(h ^ h >>> 15, 1 | h); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  const a = [...SENT]; for (let i = a.length - 1; i > 0; i--) { const j = rnd() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; }
+  let out = a.pop(); while (out.length < 200) out += ' ' + a.pop();
+  return out;
+}
+const poolAt = i => LV.slice(0, Math.min(i, 16) + 1).map(l => l[1]).join('').replace(/[,.]/g, '');
+
+/* ---------- kayıt ---------- */
+const SAVE = 'onparmak-1';
+// hd: hard levels {n: clean rounds in a row, d: done, t: changed}; rec: best speed per level; b: bonus stars; dy: day streak; dr: today's race
+const blank = r => ({r: r || 0, lv: {}, keys: {}, hist: [], cur: 0, hd: {}, rec: {}, b: 0, dy: {d: '', run: 0, c: 0}, dr: {d: '', w: 0, a: 0}});
+let S = blank(), opt = {theme: 'daktilo', hard: false, blind: false, hand: true, sw: 'off', vol: 60};
+try { S = {...S, ...JSON.parse(localStorage.getItem(SAVE) || '{}')}; opt = {...opt, ...JSON.parse(localStorage.getItem(SAVE + '-o') || '{}')}; if (opt.snd === true) opt.sw = 'daktilo'; delete opt.snd; } catch {}
+const total = k => Object.values(k).reduce((a, v) => a + (+v[0] || 0), 0);
+function merge(a, b) { // keeps the best of two devices; a later reset wins outright
+  a = {...blank(), ...a}; b = {...blank(), ...b};
+  if ((a.r || 0) !== (b.r || 0)) return (a.r || 0) > (b.r || 0) ? a : b;
+  const lv = {...b.lv};
+  for (const i in a.lv) { const x = a.lv[i], y = lv[i]; if (!y || x.s > y.s || (x.s === y.s && x.w > y.w)) lv[i] = x; }
+  const hd = {...b.hd}, rec = {...b.rec};
+  for (const i in a.hd) { const x = a.hd[i], y = hd[i]; hd[i] = {...(!y || x.t >= y.t ? x : y), d: x.d || y?.d || 0}; }
+  for (const i in a.rec) rec[i] = Math.max(a.rec[i], rec[i] || 0);
+  const dy = a.dy.d === b.dy.d ? {d: a.dy.d, run: Math.max(a.dy.run, b.dy.run), c: Math.max(a.dy.c, b.dy.c)} : a.dy.d > b.dy.d ? a.dy : b.dy;
+  const dr = a.dr.d === b.dr.d ? (a.dr.w >= b.dr.w ? a.dr : b.dr) : a.dr.d > b.dr.d ? a.dr : b.dr;
+  const h = new Map([...(b.hist || []), ...a.hist].map(x => [x[0], x]));
+  return {r: a.r, lv, keys: total(a.keys) >= total(b.keys || {}) ? a.keys : b.keys, hist: [...h.values()].sort((x, y) => x[0] - y[0]).slice(-60), cur: a.cur, hd, rec, b: Math.max(a.b, b.b), dy, dr};
+}
+let doc = null, chain = Promise.resolve();
+function save() {
+  try { localStorage.setItem(SAVE, JSON.stringify(S)); localStorage.setItem(SAVE + '-o', JSON.stringify(opt)); } catch {}
+  if (doc) chain = chain.then(sync).catch(() => {});
+}
+async function sync() {
+  const snap = await doc.get();
+  if (!snap.exists && snap.metadata?.fromCache) return;
+  const old = snap.exists ? JSON.parse(JSON.stringify(snap.data())) : null;
+  if (old) S = merge(S, old);
+  if (JSON.stringify(old) !== JSON.stringify(S)) await doc.set(JSON.parse(JSON.stringify(S)));
+}
+async function connect() {
+  try {
+    const [db, user] = await Promise.all([window.claude?.use?.('db'), window.claude?.use?.('user')]);
+    const id = db && user && await user.id();
+    if (!id) return;
+    doc = db.doc('data/users/' + id + '/progress');
+    const fresh = !Object.keys(S.lv).length && !pos;
+    await (chain = chain.then(sync));
+    try { localStorage.setItem(SAVE, JSON.stringify(S)); } catch {}
+    if (fresh && !pos) load(opt.hard ? home() : firstOpen()); else draw();
+  } catch {}
+}
+
+/* ---------- oyun ---------- */
+let cur = 0, text = '', spans = [], pos = 0, wrong = 0, miss = {}, time = 0, last = 0, over = false, overAt = 0, stuck = false, odd = 0, capsOn = false;
+const strict = () => opt.hard && cur >= 0;
+const hardDone = i => !!S.hd[i]?.d;
+const isOpen = i => i === 0 || (opt.hard ? !!S.lv[i] && hardDone(i - 1) : !!S.lv[i - 1] || !!S.lv[i]);
+const home = () => { if (!opt.hard) return Math.min(S.cur || 0, LV.length - 1); let i = 0; while (i < LV.length - 1 && hardDone(i) && isOpen(i + 1)) i++; return i; };
+const stars = () => Object.values(S.lv).reduce((n, v) => n + Math.min(3, +v.s || 0), 0) + (+S.b || 0);
+const RANKS = [[0, 'Çaylak'], [15, 'Çırak'], [45, 'Kalfa'], [90, 'Usta'], [150, 'Büyük usta'], [240, 'Efsane']];
+const rank = n => RANKS.filter(x => x[0] <= n).length - 1;
+const record = i => Math.max(+S.rec[i] || 0, +S.lv[i]?.w || 0);
+const topSpeed = () => Math.max(0, ...S.hist.map(x => +x[1] || 0));
+let foe = [0, ''];
+const rival = i => i === -1 ? [0, ''] : i === -2 ? (S.dr.d === today() ? [+S.dr.w, 'bugünkü rekorun'] : topSpeed() ? [topSpeed(), 'en iyi hızın'] : [20, 'başlangıç hızı'])
+  : record(i) ? [record(i), 'rekorun'] : [LV[i][2], 'hedef hız'];
+function lead() { // white mark on the roller: where the rival would be now
+  const t = time + (last && !over ? Math.min(performance.now() - last, 5000) : 0), g = Math.min(text.length, foe[0] * 5 / 6e4 * t), d = Math.round(pos - g);
+  $('ghost').style.setProperty('--g', g / text.length); $('ghost').hidden = !foe[0];
+  $('r-l').textContent = foe[0] ? Math.abs(d) : ''; $('r-lt').textContent = !foe[0] ? '' : d > 0 ? 'harf öndesin' : d < 0 ? 'harf geridesin' : 'başa baş';
+  $('g-l').textContent = foe[0] ? `beyaz çizgi: ${foe[1]}, ${foe[0]}` : '';
+}
+setInterval(() => { if (last && !over) lead(); }, 120);
+const pips = (n, label) => Array.from({length: 5}, (_, i) => `<i class="${i < n ? 'on' : ''}"></i>`).join('') + `<span>${label}</span>`;
+const firstOpen = () => { const i = LV.findIndex((_, i) => !S.lv[i]); return i < 0 ? LV.length - 1 : i; };
+const wpm = () => time > 800 ? Math.round(pos / 5 / (time / 6e4)) : 0;
+const acc = () => pos + wrong ? Math.floor(100 * pos / (pos + wrong)) : 100;
+const name = i => i === -2 ? 'Günün yarışı' : i < 0 ? 'Zayıf tuşların' : i > 19 ? `Dakikada ${LV[i][0]} kelime` : LV[i][1] === 'NUMS' ? 'Rakamlar' : LV[i][1] === 'CAPS' ? 'Büyük harfler' : LV[i][1] === 'PUNCT' ? 'Soru, ünlem, kesme' : LV[i][1] === 'z,.' ? 'Z, virgül ve nokta' : LV[i][0];
+
+function load(i, keep) {
+  cur = i; if (i >= 0 && !opt.hard) S.cur = i;
+  foe = rival(i);
+  text = keep?.text || makeText(i);
+  pos = 0; wrong = 0; miss = {}; time = 0; last = 0; over = false; stuck = false; odd = 0;
+  $('text').replaceChildren(...[...text].map(c => { const s = document.createElement('span'); s.textContent = c; return s; }));
+  spans = [...$('text').children];
+  if (keep?.pos) { pos = keep.pos; wrong = keep.wrong; time = keep.time; spans.slice(0, pos).forEach(s => s.className = 'ok'); }
+  $('win').hidden = false; $('done').hidden = true;
+  $('title').textContent = (i < 0 ? '' : `${opt.hard ? 'Zor seviye' : 'Seviye'} ${i + 1}: `) + name(i);
+  $('tip').textContent = i === -2 ? 'Bugün herkese aynı metin çıkar. En az %95 doğrulukla bitirirsen hızın yazılır.' : opt.hard && i >= 0 ? 'Beş turu üst üste hatasız bitir. Tek yanlış tuş turu bitirir, seriyi sıfırlar.' : i < 0 ? 'En çok yanıldığın ve en yavaş bastığın tuşlar. Burada hedef yok, temiz yaz.' : LV[i][4];
+  $('g-w').textContent = i < 0 ? '' : 'hedef ' + LV[i][2];
+  $('g-a').textContent = i < 0 ? '' : opt.hard ? 'hedef %100' : 'hedef %' + LV[i][3];
+  $('skip').hidden = opt.hard || i < 0 || i >= LV.length - 1 || !!S.lv[i];
+  draw(); step();
+}
+
+function step() { // point at the next key
+  document.querySelectorAll('#kb .now, #text .now').forEach(e => e.classList.remove('now'));
+  $('r-w').textContent = wpm(); $('r-a').textContent = '%' + acc();
+  $('bar').style.setProperty('--p', pos / text.length); lead();
+  $('a1').setAttribute('d', ''); $('a2').setAttribute('d', '');
+  for (let f = 0; f < 10; f++) $('h' + f).style.visibility = '';
+  if (over) return note();
+  const c = text[pos], k = KEY[c], el = spans[pos];
+  el.classList.add('now');
+  const lh = parseFloat(getComputedStyle($('text')).lineHeight), line = Math.round(el.offsetTop / lh);
+  $('text').style.transform = `translateY(${-Math.max(0, line - 1) * lh}px)`;
+  const prev = KEY[text[pos - 1]];
+  const f = c === ' ' ? (prev && prev.f > 3 ? 8 : 9) : k.f;
+  $('c-' + k.id).classList.add('now'); $('t-' + k.id).classList.add('now');
+  const at = c === ' ' ? HOME[f] : [k.x, k.y + 6];
+  $('a1').setAttribute('d', reach(f, ...at)); $('h' + f).style.visibility = 'hidden';
+  if (k.shift) {
+    const g = k.shift === 'sl' ? 0 : 7;
+    $('c-' + k.shift).classList.add('now'); $('t-' + k.shift).classList.add('now');
+    $('a2').setAttribute('d', reach(g, g ? 770 : 45, 214)); $('h' + g).style.visibility = 'hidden';
+  }
+  note();
+}
+
+function note() {
+  const q = $('cue');
+  const say = t => q.textContent = t;
+  if (over) return say('Devam etmek için Enter’a bas.');
+  if (matchMedia('(hover:none) and (pointer:coarse)').matches && !pos) return say('Bu uygulama gerçek bir klavye ister. Bilgisayarda aç.');
+  if (!document.hasFocus()) return say('Başlamak için kâğıda bir kez tıkla.');
+  if (capsOn && low(text[pos]) === text[pos]) return say('Caps Lock açık. Kapatıp devam et.');
+  if (odd) return say('Klavye dilin Türkçe Q görünmüyor. Windows tuşu + Boşluk ile değiştir.');
+  const c = text[pos], k = KEY[c], b = document.createElement('b');
+  b.textContent = c === ' ' ? 'Boşluk' : low(c) !== c ? c : up(c);
+  q.replaceChildren(b, ` ${NAMES[k.f]}${k.f > 7 ? '' : [1, 3, 4, 6].includes(k.f) ? ' parmağı' : ' parmak'}` + (k.shift ? `, Shift ${k.shift === 'sl' ? 'sol' : 'sağ'} serçe` : ''));
+}
+
+/* ---------- switch sesleri: kayıt yok, her ses burada hesaplanır ---------- */
+// pitches stay above 300 Hz, since laptop speakers lose what is lower
+// layer: start ms, loudness, pitch Hz, fade ms, share of noise (0 = tone, 1 = noise)
+const SWITCH = {
+  off: ['Kapalı', '', 'transparent'],
+  red: ['Red', 'yumuşak, tok', '#d5322b', .55, [[0, .2, 1500, 3, 1], [9, .65, 390, 14, .3], [9, .7, 1000, 8, .9]], [[0, .22, 700, 6, 1], [0, .1, 1900, 3, 1]]],
+  brown: ['Brown', 'hafif tık, tok', '#8a5a36', .65, [[0, .6, 2300, 3, .9], [10, .6, 430, 13, .3], [10, .7, 1250, 7, .9]], [[0, .25, 850, 6, 1], [0, .16, 2200, 3, 1]]],
+  blue: ['Blue', 'tiz, net tık', '#2f7fd6', .8, [[0, .85, 4300, 3.2, .5], [3, .35, 6200, 2, .8], [13, .5, 300, 11, .3], [13, .32, 1500, 6, 1]], [[0, .42, 4800, 2.6, .5], [6, .22, 1100, 6, 1]]],
+  green: ['Green', 'sert, yüksek tık', '#2c9a57', 1, [[0, .95, 2900, 4.4, .45], [2, .4, 4700, 2.5, .8], [16, .7, 340, 15, .3], [16, .38, 1200, 7, 1]], [[0, .5, 3300, 3, .5], [7, .28, 900, 7, 1]]],
+  daktilo: ['Daktilo', 'çekiç vuruşu', '#5d6b6b', .95, [[0, .5, 420, 12, .4], [0, .4, 1700, 5, .8], [24, .95, 2500, 5, .8], [24, .5, 330, 20, .3]], [[0, .2, 1300, 6, 1]]]};
+const PLACE = {Space: 412, Enter: 855, Backspace: 840, ShiftLeft: 37, ShiftRight: 817, Tab: 45, CapsLock: 52};
+Object.values(KEY).forEach(k => { PLACE[k.code] ??= k.x; });
+let au, made = {};
+function press(sw, up) { // builds one key sound and keeps it
+  const id = sw + up; if (made[id]) return made[id];
+  const [, , , loud, down, rise] = SWITCH[sw], sr = au.sampleRate, n = sr * .16 | 0, buf = au.createBuffer(1, n, sr), out = buf.getChannelData(0);
+  for (const [at, amp, hz, fade, mix] of up ? rise : down) {
+    const i0 = at / 1000 * sr | 0, w = 2 * Math.PI * hz / sr, q = Math.exp(-Math.PI * hz * .45 / sr), a = new Float32Array(n - i0);
+    let y1 = 0, y2 = 0, top = 1e-6;
+    for (let i = 0; i < a.length; i++) { const y = 2 * q * Math.cos(w) * y1 - q * q * y2 + Math.random() * 2 - 1; y2 = y1; y1 = y; a[i] = y; if (i < sr * .02) top = Math.max(top, Math.abs(y)); }
+    for (let i = 0; i < a.length; i++) { const t = i / sr * 1000; out[i0 + i] += amp * Math.min(1, t / .25) * Math.exp(-t / fade) * (mix * a[i] / top + (1 - mix) * Math.sin(w * i)); }
+  }
+  const peak = out.reduce((m, v) => Math.max(m, Math.abs(v)), 0), g = .85 * loud * (up ? .4 : 1) / peak;
+  for (let i = 0; i < n; i++) out[i] *= g;
+  return made[id] = buf;
+}
+function sound(code, up, wait = 0) {
+  if (opt.sw === 'off') return;
+  try {
+    au ||= new AudioContext(); if (au.state === 'suspended') au.resume();
+    const s = au.createBufferSource(), g = au.createGain(), p = au.createStereoPanner(), x = PLACE[code] ?? 412;
+    s.buffer = press(opt.sw, up);
+    // wide keys sound deeper, and every key keeps its own slight pitch
+    s.playbackRate.value = (/Space|Enter|Shift|Backspace/.test(code) ? .8 : .95 + x * 7 % 10 / 100) + Math.random() * .03;
+    p.pan.value = (x - 450) / 1100; g.gain.value = (opt.vol / 100) ** 1.5;
+    s.connect(g).connect(p).connect(au.destination); s.start(au.currentTime + wait);
+  } catch {}
+}
+addEventListener('keydown', e => { if (!e.repeat) sound(e.code, 0); }, true);
+addEventListener('keyup', e => sound(e.code, 1), true);
+
+addEventListener('keydown', e => {
+  if (e.ctrlKey && !e.altKey || e.metaKey) return;
+  const btn = e.target.closest?.('button,a');
+  if (btn && (e.key === 'Enter' || e.key === ' ')) return;
+  if (e.key === 'Escape') { const p = POPS.find(x => !$(x[1]).hidden); if (p) { menu(''); return $(p[0]).focus(); } return load(cur); }
+  if (over) { if (e.key === 'Enter' && !e.repeat && performance.now() - overAt > (strict() ? 250 : 500)) { e.preventDefault(); $('d-next').click(); } else if (e.key === ' ') e.preventDefault(); return; }
+  if (e.key.length !== 1) { if (e.key === 'Backspace') e.preventDefault(); return; }
+  e.preventDefault(); menu('');
+  if (btn) $('paper').focus({preventScroll: true});
+  if (e.repeat) return;
+  const now = performance.now(), gap = last ? Math.min(now - last, 5000) : 0;
+  const c = text[pos], k = KEY[c], st = c === ' ' ? null : (S.keys[low(c)] ||= [0, 0, 0]);
+  capsOn = !!e.getModifierState?.('CapsLock');
+  time += gap; last = now;
+  if (e.key === c) {
+    if (st) { st[0]++; if (stuck) st[1]++; else if (gap && gap < 3000) st[2] = Math.round(st[2] ? st[2] * .9 + gap * .1 : gap); }
+    spans[pos].className = stuck ? 'bad' : 'ok';
+    const cp = $('c-' + k.id); cp.classList.add('hit'); setTimeout(() => cp.classList.remove('hit'), 90);
+    stuck = false; pos++;
+    if (e.code === k.code) odd = 0;
+    pos === text.length ? finish() : step();
+  } else {
+    // right key, wrong keyboard language or Caps Lock: a warning, not a mistake
+    if (e.code && e.code === k.code && low(e.key) !== k.base && !e.shiftKey && !k.shift) { odd++; return note(); }
+    if (capsOn && low(e.key) === low(c)) return note();
+    wrong++; miss[c] = (miss[c] || 0) + 1; stuck = true;
+    if (strict()) { if (st) { st[0]++; st[1]++; } return finish(e.key); }
+    $('r-a').textContent = '%' + acc(); note();
+  }
+});
+
+const show = c => c === ' ' ? 'Boşluk' : low(c) !== c ? c : up(c);
+function finish(bad) {
+  over = true; overAt = performance.now();
+  const w = wpm(), a = acc(), L = LV[cur], was = rank(stars()), got = [], T = today(), old = cur >= 0 ? record(cur) : 0;
+  const win = (n, why) => { S.b = (+S.b || 0) + n; got.push([n, why]); };
+  const hard = Object.entries(miss).sort((x, y) => y[1] - x[1]).slice(0, 3).map(x => show(x[0])).join(', ');
+  const tail = hard ? ` En çok takıldığın: ${hard}.` : ' Hiç hata yapmadın.', sum = `Dakikada ${w} kelime, %${a} doğruluk.`;
+  let head, body, next = 'Tekrar dene', go = () => load(cur), again = null;
+
+  if (!bad) {
+    S.hist.push([Date.now(), w, a, cur]); S.hist = S.hist.slice(-60);
+    if (S.dy.d !== T) S.dy = {d: T, run: S.dy.d === today(-1) ? S.dy.run + 1 : 1, c: 0};
+    if (++S.dy.c === 5) win(2, 'günlük hedef');
+    if (cur >= 0 && a >= 95 && w > old) { S.rec[cur] = w; if (old) win(1, 'yeni rekor'); }
+  }
+  if (strict()) {
+    const h = S.hd[cur] ||= {n: 0, d: 0, t: 0}, n = h.n; h.t = Date.now();
+    if (bad) {
+      h.n = 0; head = n ? `${n} turluk seri bozuldu` : 'Bir hata, baştan';
+      body = (pos ? `${text.length} harfin ${pos} tanesini hatasız yazdın. ` : 'Daha ilk harfte ') + `${show(text[pos])} yerine ${show(bad)} bastın.`;
+    } else if (w < L[2]) { head = 'Hatasız ama yavaş'; body = `Dakikada ${w} kelime, hedef ${L[2]}. Bu tur sayılmadı ama seri bozulmadı: ${n} / 5.`; }
+    else {
+      win(1, 'hatasız tur'); h.n = n + 1; head = `Hatasız! Seri ${h.n} / 5`; body = sum; next = 'Sıradaki tur';
+      if (h.n >= 5) {
+        h.n = 0; head = h.d ? 'Beşte beş, yine' : 'Zor seviye geçildi'; if (!h.d) win(5, 'zor seviye'); h.d = 1;
+        if (cur === LV.length - 1) { next = 'Yeniden yaz'; body += ' Zor modun tamamı bitti.'; }
+        else if (isOpen(cur + 1)) { next = 'Sonraki zor seviye'; go = () => load(cur + 1); }
+        else { next = 'Normal moda dön'; body += ' Sıradaki zor seviye, o seviyeyi normal modda geçince açılır.'; go = () => mode(false); }
+      }
+    }
+  } else if (cur === -2) {
+    const best = S.dr.d === T ? S.dr.w : 0;
+    head = a < 95 ? 'Tekrar dene' : w > best ? 'Bugünkü en iyi hızın' : 'Yarış bitti'; body = sum + (a < 95 ? ' Hızının yazılması için %95 gerekiyor.' : w > best ? '' : ` Bugünkü en iyin ${best}.`) + tail;
+    if (a >= 95 && w > best) { S.dr = {d: T, w, a}; if (best) win(1, 'yeni rekor'); }
+    next = 'Tekrar yarış'; again = ['Seviyelere dön', () => load(home())];
+  } else if (cur < 0) { head = 'Tur bitti'; body = sum + tail; next = 'Seviyelere dön'; go = () => load(home()); again = ['Bir tur daha', () => load(-1)]; }
+  else if (a < L[3]) { head = 'Tekrar dene'; body = `%${a} oldu, geçmek için %${L[3]} gerekiyor. Biraz yavaşla ve temiz yaz.` + tail; }
+  else if (w < L[2]) { head = 'Tekrar dene, hız az kaldı'; body = `Dakikada ${w} kelime oldu, hedef ${L[2]}. Bir tur daha yaz, parmakların hatırlayacak.`; }
+  else {
+    const s = 1 + (a >= 98) + (w >= L[2] * 1.3), o = S.lv[cur], more = s - (+o?.s || 0);
+    if (!o || s > o.s || (s === o.s && w > o.w)) S.lv[cur] = {s, w, a};
+    if (more > 0) got.push([more, 'seviye']);
+    head = cur === LV.length - 1 ? 'Son seviyeyi de geçtin' : 'Seviye geçildi'; body = sum + tail; $('skip').hidden = true;
+    if (cur < LV.length - 1) { next = 'Sonraki seviye'; go = () => load(cur + 1); again = ['Tekrar yaz', () => load(cur)]; }
+  }
+  if (got.length) body += ` +${got.reduce((n, x) => n + x[0], 0)} yıldız (${got.map(x => x[1]).join(', ')}).`;
+  if (rank(stars()) > was) body += ` Yeni rütben: ${RANKS[rank(stars())][1]}.`;
+  $('d-h').textContent = head; $('d-p').textContent = body; $('d-next').textContent = next;
+  $('d-next').onclick = () => { go(); paper(); };
+  $('d-again').hidden = !again; if (again) { $('d-again').textContent = again[0]; $('d-again').onclick = () => { again[1](); paper(); }; }
+  $('d-dare').hidden = !(cur === -2 && S.dr.d === T && a >= 95);
+  $('win').hidden = true; $('done').hidden = false;
+  step(); draw(); save();
+}
+
+/* ---------- seviyeler ve ilerleme ---------- */
+function weakKeys() {
+  const r = [...'abcçdefgğhıijklmnoöpqrsştuüvwxyz'].map(c => [c, S.keys[c]]).filter(x => x[1] && +x[1][0] >= 5);
+  if (r.length < 4) return [];
+  const m = r.reduce((s, x) => s + +x[1][2], 0) / r.length || 1;
+  return r.map(([c, k]) => [c, 4 * k[1] / k[0] + k[2] / m]).sort((a, b) => b[1] - a[1]).slice(0, 4).map(x => x[0]);
+}
+function draw() {
+  const n = stars(), k = rank(n), up1 = RANKS[k + 1], h5 = strict() ? S.hd[cur] : null, T = today();
+  $('me').textContent = `${n} yıldız, ${RANKS[k][1]}`;
+  $('streak').hidden = !strict(); $('streak').innerHTML = pips(h5?.n || 0, `${+h5?.n || 0} / 5 hatasız tur${h5?.d ? ', bu seviye tamam' : ''}`);
+  $('k-h').textContent = `Rütben: ${RANKS[k][1]}`; $('k-b').style.width = up1 ? 100 * (n - RANKS[k][0]) / (up1[0] - RANKS[k][0]) + '%' : '100%';
+  $('k-p').textContent = up1 ? `${n} yıldızın var. ${up1[1]} olmana ${up1[0] - n} yıldız kaldı.` : `${n} yıldızın var. En yüksek rütbedesin.`;
+  const c = S.dy.d === T ? +S.dy.c : 0, run = S.dy.d === T || S.dy.d === today(-1) ? +S.dy.run : 0;
+  $('y-h').textContent = run > 1 ? `${run} gündür üst üste yazıyorsun` : 'Bugünkü hedefin'; $('y-b').innerHTML = pips(c, `${c} / 5 tur`);
+  $('y-p').textContent = c >= 5 ? 'Bugünkü hedef tamam. Yarın yine gel.' : 'Günde 5 tur yaklaşık on dakika sürer.';
+  const raced = S.dr.d === T;
+  $('dr-w').textContent = raced ? `${+S.dr.w} kelime/dk` : 'Henüz yarışmadın'; $('dr-p').textContent = raced ? `Bugünkü en iyin, %${+S.dr.a} doğruluk.` : 'Metin gece yarısı değişir.';
+  $('race').textContent = raced ? 'Tekrar yarış' : 'Yarışa başla'; $('dare').hidden = !raced;
+  $('lv-h').textContent = opt.hard ? 'Zor seviyeler' : 'Seviyeler';
+  $('lv-p').textContent = opt.hard ? 'Bir zor seviye, önceki zor seviye bitince ve aynı seviyeyi normal modda geçince açılır.' : 'Geçmek için en az %95 doğruluk ve seviyenin hızı gerekir.';
+  $('stages').innerHTML = STAGES.map(([t, d, a, b]) => `<div class="stage"><div><h3>${t}</h3><p>${d}</p></div><div class="keys">` +
+    LV.slice(a, b).map((l, j) => {
+      const i = a + j, r = opt.hard ? S.hd[i]?.d && S.hd[i] : S.lv[i], hn = +S.hd[i]?.n || 0, s = r ? Math.min(3, +r.s || 0) : 0, o = isOpen(i);
+      return `<button class="lv ${r ? 'done' : ''} ${i === cur ? 'cur' : ''}" data-i="${i}" ${o ? '' : 'disabled'} aria-label="Seviye ${i + 1}, ${name(i)}${!o ? ', kilitli' : opt.hard ? r ? ', tamam' : `, ${hn} / 5` : r ? `, ${s} yıldız` : ''}">${l[0]}<small>${!o ? 'kilitli' : opt.hard ? (r ? 'tamam' : hn + ' / 5') : r ? (s ? '★'.repeat(s) + '☆'.repeat(3 - s) : 'atlandı') : i === cur ? 'şimdi' : 'açık'}</small></button>`;
+    }).join('') + '</div></div>').join('');
+
+  const F = Array.from({length: 8}, () => [0, 0, 0, 0]);
+  for (const c in S.keys) { const k = KEY[c], v = S.keys[c].map(Number); if (k && k.f < 8 && v[0]) { const x = F[k.f]; x[0] += v[0]; x[1] += v[1]; if (v[2]) { x[2] += v[2] * v[0]; x[3] += v[0]; } } }
+  const sp = F.map(x => x[3] ? Math.round(6e4 / (x[2] / x[3])) : 0), max = Math.max(...sp, 1);
+  const used = sp.map((v, i) => [v, i]).filter(x => x[0]), slow = used.sort((a, b) => a[0] - b[0])[0];
+  $('f-h').textContent = used.length > 3 ? `En yavaş parmağın: ${NAMES[slow[1]]}` : 'Parmakların';
+  $('fing').innerHTML = F.map((x, i) => `<div class="fr"><span>${NAMES[i]}</span><i style="width:${sp[i] ? Math.max(4, 100 * sp[i] / max) : 1}%;background:var(--c${tone(i)})"></i><span>${sp[i] ? `${sp[i]} tuş/dk, %${Math.floor(100 * (1 - Math.min(1, x[1] / x[0])))}` : 'henüz yok'}</span></div>`).join('');
+  $('weak').hidden = !weakKeys().length;
+
+  const h = S.hist.slice(-24).map(x => +x[1] || 0), best = topSpeed();
+  $('h-h').textContent = best ? `En iyi hızın: dakikada ${best} kelime` : 'Hızın';
+  $('hist').innerHTML = h.map(v => `<i style="height:${Math.max(3, 100 * v / (Math.max(...h) || 1))}%" title="${v} kelime/dk"></i>`).join('');
+  $('h-p').textContent = h.length ? `Son ${h.length} tur. Kırmızı çubuk en sonuncusu: ${h.at(-1)} kelime/dk.` : 'İlk turu bitirince hızın burada görünür.';
+}
+
+/* ---------- düğmeler ---------- */
+const paper = () => $('paper').focus({preventScroll: true});
+$('stages').addEventListener('click', e => { const b = e.target.closest('.lv'); if (b) { load(+b.dataset.i); scrollTo({top: 0}); paper(); } });
+const mode = on => { opt.hard = on; look(); load(home()); save(); };
+$('o-hard').onclick = () => { mode(!opt.hard); paper(); };
+$('race').onclick = () => { load(-2); scrollTo({top: 0}); paper(); };
+async function dare() {
+  const day = new Date().toLocaleDateString('tr', {day: 'numeric', month: 'long'});
+  const t = `On parmak yazma, ${day} yarışı: dakikada ${+S.dr.w} kelime, %${+S.dr.a} doğruluk. Aynı metin sana da çıkacak, geç beni.` + (location.hostname.endsWith('github.io') ? ' ' + location.origin + location.pathname : '');
+  let ok = true; try { await navigator.clipboard.writeText(t); } catch { ok = false; }
+  $('dare-p').textContent = (ok ? 'Kopyalandı, arkadaşına yapıştır: ' : 'Bunu seçip kopyala: ') + t;
+  return ok;
+}
+$('dare').onclick = dare;
+$('d-dare').onclick = async () => { $('d-dare').textContent = await dare() ? 'Kopyalandı' : 'Metin aşağıda'; setTimeout(() => $('d-dare').textContent = 'Arkadaşına meydan oku', 2000); };
+$('weak').onclick = () => { load(-1); scrollTo({top: 0}); paper(); };
+$('skip').onclick = () => { S.lv[cur] ||= {s: 0, w: 0, a: 0}; load(cur + 1); save(); paper(); };
+$('reset').onclick = () => { $('reset2').hidden = !$('reset2').hidden; $('reset').textContent = $('reset2').hidden ? 'İlerlemeyi sıfırla' : 'Vazgeç'; };
+$('reset2').onclick = () => { S = blank(Date.now()); $('reset').click(); load(home()); save(); scrollTo({top: 0}); paper(); };
+const THEMES = { // name, then swatch: case, four finger colours, active key
+  daktilo: ['Daktilo', '#28585b', '#f0c040', '#8fd0e6', '#f4f6f3', '#f4b2c1', '#d3281a'],
+  mekanik: ['Mekanik', '#14161b', '#ffcf4a', '#62d0ff', '#f3f5fa', '#ff93b7', '#7b3ff2'],
+  seker: ['Şeker', '#f6abc8', '#ffd977', '#a8dcff', '#d3c1ff', '#fff1f7', '#c2185b'],
+  retro: ['Retro', '#372d9c', '#e6ac45', '#86bade', '#f6f0e2', '#a9c77e', '#c8371b']};
+const POPS = [['o-theme', 'themes'], ['o-snd', 'sounds']];
+const menu = id => POPS.forEach(([b, m]) => { $(m).hidden = m !== id; $(b).setAttribute('aria-expanded', m === id); });
+POPS.forEach(([b, m]) => $(b).onclick = () => menu($(m).hidden ? m : ''));
+$('themes').onclick = e => { const b = e.target.closest('button'); if (b) { opt.theme = b.dataset.t; look(); save(); menu(''); paper(); } };
+const taste = () => ['KeyF', 'KeyJ', 'KeyD', 'Space'].forEach((c, i) => { sound(c, 0, i * .14); sound(c, 1, i * .14 + .075); });
+$('sw-list').onclick = e => { const b = e.target.closest('button'); if (b) { opt.sw = b.dataset.s; look(); save(); $('sw-list').querySelector(`[data-s=${opt.sw}]`).focus(); taste(); } };
+$('vol').oninput = () => { opt.vol = +$('vol').value; };
+$('vol').onchange = () => { save(); taste(); };
+addEventListener('pointerdown', e => { if (!e.target.closest('.pick')) menu(''); });
+function look() {
+  if (!THEMES[opt.theme]) opt.theme = 'daktilo';
+  if (!SWITCH[opt.sw]) opt.sw = 'off';
+  $('o-snd').textContent = 'Ses: ' + SWITCH[opt.sw][0]; $('vol').value = opt.vol;
+  $('sw-list').innerHTML = Object.entries(SWITCH).map(([k, [n, d, c]]) => `<button data-s="${k}" style="width:100%" aria-pressed="${k === opt.sw}">${k === 'off' ? '' : `<i class="stem" style="--s:${c}"></i>`}${n}${k === 'off' || k === 'daktilo' ? '' : ' switch'}<small>${d}</small></button>`).join('');
+  document.body.dataset.t = opt.theme; $('o-theme').textContent = 'Tema: ' + THEMES[opt.theme][0];
+  $('themes').innerHTML = Object.entries(THEMES).map(([k, [n, c, ...d]]) => `<button data-t="${k}" aria-pressed="${k === opt.theme}">${n}<span style="background:${c}">${d.map(x => `<i style="background:${x}"></i>`).join('')}</span></button>`).join('');
+  document.body.classList.toggle('hard', opt.hard); $('o-hard').setAttribute('aria-pressed', opt.hard);
+  $('o-blind').setAttribute('aria-pressed', opt.blind); $('o-hand').setAttribute('aria-pressed', opt.hand);
+  $('kb').classList.toggle('blind', opt.blind); $('kb').classList.toggle('nohand', !opt.hand);
+}
+for (const [id, k] of [['o-blind', 'blind'], ['o-hand', 'hand']]) $(id).onclick = () => { opt[k] = !opt[k]; look(); save(); paper(); };
+$('paper').addEventListener('click', e => { if (!e.target.closest('button')) paper(); note(); });
+addEventListener('focus', note); addEventListener('blur', () => { last = 0; note(); });
+const fit = new ResizeObserver(() => { if (!over && spans.length) step(); }); fit.observe($('win'));
+
+const start = d => {
+  look();
+  const i = Number.isInteger(d?.cur) ? d.cur : home();
+  load(i, d?.text && !d.over ? d : null);
+  paper(); connect();
+};
+const hot = window.claude?.hot;
+hot?.snapshot?.(() => ({cur, text, pos, wrong, time, over}));
+hot?.ready ? hot.ready(start) : start(hot?.data);
+}
+</script>
+</body>
+</html>
