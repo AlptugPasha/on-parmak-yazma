@@ -1,0 +1,41 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+
+    // One line per player. Everyone may read the boards, only the owner may write their own line.
+    function line(d, id) {
+      return d.keys().hasOnly(['n', 'c', 'l', 'b', 's', 'd', 'w', 't', 'ct', 'cb', 'k', 'u'])
+        && d.n is string && d.n.size() >= 2 && d.n.size() <= 16
+        && d.c.matches('[A-Z]{2}') && d.l in ['tr', 'en', 'de', 'fr']
+        && d.s is int && d.s >= 0 && d.s <= 9999
+        // speeds: today's race (w) and the best one ever (b)
+        && d.w is int && d.w >= 0 && d.w <= 230
+        && d.b is int && d.b >= d.w && d.b <= 230
+        // d is a day number. It must be today somewhere in the world, or 0 for "not raced today"
+        && d.d is int && ((d.d == 0 && d.w == 0)
+          || (request.time.toMillis() >= d.d * 86400000 - 50400000 && request.time.toMillis() <= d.d * 86400000 + 129600000))
+        // sort fields must match the values above
+        && d.t == d.d * 1000 + d.w && d.ct == d.c + string(d.t) && d.cb == d.c + string(1000 + d.b)
+        // the friend code is the start of the account id, so nobody can take someone else's
+        && d.k.matches('[0-9A-Z]{6}') && id.upper().matches(d.k + '.*')
+        && d.u == request.time;
+    }
+
+    match /players/{id} {
+      allow get: if true;
+      allow list: if request.query.limit <= 1000;
+      allow create: if request.auth != null && request.auth.uid == id && line(request.resource.data, id);
+      allow update: if request.auth != null && request.auth.uid == id && line(request.resource.data, id)
+        && request.resource.data.b >= resource.data.b;
+      allow delete: if request.auth != null && request.auth.uid == id;
+    }
+
+    // A friendship: p holds the two account ids, the document is named after both
+    match /links/{id} {
+      allow read, delete: if request.auth != null && request.auth.uid in resource.data.p;
+      allow create, update: if request.auth != null && request.resource.data.keys().hasOnly(['p'])
+        && request.resource.data.p.size() == 2 && request.auth.uid in request.resource.data.p
+        && id == request.resource.data.p[0] + '_' + request.resource.data.p[1];
+    }
+  }
+}

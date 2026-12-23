@@ -1,8 +1,8 @@
 # On parmak yazma
 
-Türkçe Q klavyede bakmadan, on parmakla ve hızlı yazmayı seviye seviye öğreten ücretsiz uygulama. Tek dosya, kurulum yok.
+Klavyeye bakmadan, on parmakla ve hızlı yazmayı seviye seviye öğreten ücretsiz uygulama. Türkçe Q, İngilizce, Almanca ve Fransızca klavyelerle çalışır. Tek dosya, kurulum yok.
 
-*A free touch typing trainer for the Turkish Q keyboard. One HTML file, no install. [English below](#english).*
+*A free touch typing trainer in English (QWERTY), German (QWERTZ), French (AZERTY) and Turkish (Q). One HTML file, no install. [English below](#english).*
 
 **[Uygulamayı hemen aç](https://alptugpasha.github.io/on-parmak-yazma/)** (indirmeden, tarayıcıda)
 
@@ -10,7 +10,8 @@ Türkçe Q klavyede bakmadan, on parmakla ve hızlı yazmayı seviye seviye öğ
 
 ## Neler var
 
-- **26 seviye.** F ve J ile başlar, bütün harfler, büyük harf, noktalama ve rakamlarla devam eder, dakikada 90 kelimeye kadar çıkar. Seviye geçmek için %95 doğruluk gerekir.
+- **4 dil.** Türkçe Q, English QWERTY, Deutsch QWERTZ ve Français AZERTY. Klavye, kelimeler ve menüler birlikte değişir, her dilin seviyeleri ayrı ilerler.
+- **26 seviye** (Fransızcada 28). F ve J ile başlar, bütün harfler, büyük harf, noktalama ve rakamlarla devam eder, dakikada 90 kelimeye kadar çıkar. Seviye geçmek için %95 doğruluk gerekir.
 - **Doğru parmak.** Ekrandaki eller sıradaki tuşu ve ona basması gereken parmağı gösterir.
 - **Zor mod.** Geçtiğin seviyeleri 5 tur üst üste hatasız bitir. Tek yanlış tuş seriyi sıfırlar.
 - **Günün yarışı.** O gün herkese aynı metin çıkar. Sonucunu kopyalayıp arkadaşına meydan oku.
@@ -28,7 +29,7 @@ Türkçe Q klavyede bakmadan, on parmakla ve hızlı yazmayı seviye seviye öğ
 
 **İndirerek:** Yukarıdaki yeşil **Code** düğmesinden **Download ZIP** seç, ZIP dosyasını çıkar ve `index.html` dosyasına çift tıkla. İnternet olmadan da çalışır.
 
-Bilgisayar ve Türkçe Q klavye gerekir. `Esc` turu baştan başlatır, `Enter` sonraki tura geçer.
+Bilgisayar ve gerçek bir klavye gerekir. Dili sağ üstten seçersin. `Esc` turu baştan başlatır, `Enter` sonraki tura geçer.
 
 ## Bilmen gerekenler
 
@@ -38,18 +39,19 @@ Bilgisayar ve Türkçe Q klavye gerekir. `Esc` turu baştan başlatır, `Enter` 
 
 ## Katkı
 
-Hata bulduysan ya da fikrin varsa **Issues** bölümüne yaz. Bütün kod `index.html` içinde, derleme adımı yok: dosyayı değiştir, tarayıcıda yenile. Türkçe F klavye düzeni ve yeni cümleler iyi bir başlangıç olur.
+Hata bulduysan ya da fikrin varsa **Issues** bölümüne yaz. Bütün kod `index.html` içinde, derleme adımı yok: dosyayı değiştir, tarayıcıda yenile. Bir dilin klavyesi, kelimeleri ve menüleri `LANGS` tablosunda durur; Türkçe F klavye, yeni bir dil ya da yeni cümleler iyi bir başlangıç olur.
 
 ## English
 
-A touch typing trainer for the Turkish Q layout. The on-screen hands show which finger presses the next key.
+A touch typing trainer for US QWERTY, German QWERTZ, French AZERTY and Turkish Q. The on-screen hands show which finger presses the next key.
 
-- 26 levels, from F and J up to 90 words per minute, with 95% accuracy needed to pass
+- Keyboard, words and menus change together, and the first visit follows your browser's language
+- 26 levels (28 in French), from F and J up to 90 words per minute, with 95% accuracy needed to pass
 - Hard mode: five perfect rounds in a row
 - A daily race with the same text for everyone, plus stars, ranks and day streaks
 - Four keyboard themes and synthesized switch sounds (red, brown, blue, green, typewriter)
 
-[Open it in your browser](https://alptugpasha.github.io/on-parmak-yazma/), or download the ZIP and open `index.html`. The interface is in Turkish. Progress stays in your browser.
+[Open it in your browser](https://alptugpasha.github.io/on-parmak-yazma/), or download the ZIP and open `index.html`. Pick your language at the top right. Progress stays in your browser.
 
 ## Lisans
 
