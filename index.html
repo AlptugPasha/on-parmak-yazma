@@ -1001,7 +1001,7 @@ function draw() {
 
 /* ---------- sıralama: Firebase Firestore, kütüphane kullanmadan ---------- */
 // This project id and key are public by design. What may be read or written is decided by firestore.rules
-const NET = {pid: '', key: ''};
+const NET = {pid: 'on-parmak-yazma', key: 'AIzaSyAyl3Vvsh8-35ihUl2VByGbQ8NtQkriDIg'};
 const SITE = 'https://alptugpasha.github.io/on-parmak-yazma/';
 const online = !!NET.pid && !window.claude;
 const DB = `projects/${NET.pid}/databases/(default)/documents`, FS = 'https://firestore.googleapis.com/v1/' + DB;
